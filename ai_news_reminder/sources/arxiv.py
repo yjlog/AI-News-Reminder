@@ -15,7 +15,7 @@ from ai_news_reminder.sources.base import SourceAdapter
 
 logger = logging.getLogger(__name__)
 
-ARXIV_API_BASE = "http://export.arxiv.org/api/query"
+ARXIV_API_BASE = "https://export.arxiv.org/api/query"
 
 
 @register_source(SourceType.ARXIV)
@@ -89,11 +89,7 @@ class ArxivSource(SourceAdapter):
             if not title:
                 return None
 
-            authors = [
-                a.get("name", "")
-                for a in entry.get("authors", [])
-                if a.get("name")
-            ]
+            authors = [a.get("name", "") for a in entry.get("authors", []) if a.get("name")]
 
             published = None
             if entry.get("published"):
@@ -102,11 +98,7 @@ class ArxivSource(SourceAdapter):
                 except (ValueError, TypeError):
                     pass
 
-            categories = [
-                t.get("term", "")
-                for t in entry.get("tags", [])
-                if t.get("term")
-            ]
+            categories = [t.get("term", "") for t in entry.get("tags", []) if t.get("term")]
             primary = entry.get("arxiv_primary_category", {})
             if primary.get("term"):
                 cat = primary["term"]

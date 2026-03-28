@@ -46,7 +46,7 @@ class AppConfig(BaseSettings):
         env_prefix="AI_NEWS_",
         env_file=".env",
         env_file_encoding="utf-8",
-        extra="forbid",
+        extra="ignore",
     )
 
     days: int = Field(default=5, ge=1, le=90)

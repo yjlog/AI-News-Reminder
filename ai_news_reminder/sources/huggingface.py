@@ -16,8 +16,8 @@ HF_MODELS_URL = "https://huggingface.co/api/models"
 HF_DATASETS_URL = "https://huggingface.co/api/datasets"
 
 BLOG_FEEDS = {
-    "OpenAI Blog": "https://openai.com/blog/rss.xml",
-    "Anthropic News": "https://www.anthropic.com/news/rss.xml",
+    "OpenAI Blog": "https://openai.com/news/rss.xml",
+    "Anthropic News": "https://www.anthropic.com/feed",
     "Google DeepMind": "https://deepmind.google/blog/rss/",
 }
 
@@ -52,7 +52,7 @@ class HuggingfaceSource(SourceAdapter):
             headers["Authorization"] = f"Bearer {token}"
 
         for label, url in [("models", HF_MODELS_URL), ("datasets", HF_DATASETS_URL)]:
-            fetch_url = f"{url}?sort=trending&limit=30"
+            fetch_url = f"{url}?sort=downloads&limit=30"
             try:
                 async with httpx.AsyncClient(timeout=30) as client:
                     resp = await client.get(fetch_url, headers=headers)

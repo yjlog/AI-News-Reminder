@@ -9,11 +9,12 @@ def register_source(source_type: SourceType):
     def decorator(cls: type[SourceAdapter]) -> type[SourceAdapter]:
         _SOURCE_REGISTRY[source_type] = cls
         return cls
+
     return decorator
 
 
 def get_enabled_sources(config: AppConfig) -> list[SourceAdapter]:
-    from ai_news_reminder.sources import arxiv, github, huggingface, rss  # noqa: F401
+    from ai_news_reminder.sources import arxiv, github, huggingface  # noqa: F401
 
     adapters = []
     source_config_map = {
