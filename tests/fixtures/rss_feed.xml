@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>OpenAI Blog</title>
+    <link>https://openai.com/blog</link>
+    <description>OpenAI Blog Feed</description>
+    <item>
+      <title>GPT-5: A New Era of Reasoning</title>
+      <link>https://openai.com/blog/gpt-5-reasoning</link>
+      <pubDate>Wed, 25 Mar 2026 10:00:00 GMT</pubDate>
+      <author>OpenAI Team</author>
+      <description>GPT-5 sets new benchmarks across reasoning, coding, and math tasks.</description>
+    </item>
+    <item>
+      <title>OpenAI Announces New Safety Research Partnership</title>
+      <link>https://openai.com/blog/safety-partnership</link>
+      <pubDate>Mon, 23 Mar 2026 14:00:00 GMT</pubDate>
+      <author>OpenAI Safety Team</author>
+      <description>We are partnering with leading universities to advance AI safety research.</description>
+    </item>
+  </channel>
+</rss>

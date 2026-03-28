@@ -1,0 +1,44 @@
+[project]
+name = "ai-news-reminder"
+version = "0.1.0"
+description = "CLI tool that aggregates AI news from multiple sources and generates markdown digests"
+requires-python = ">=3.12"
+dependencies = [
+    "typer>=0.24.1",
+    "rich>=14.3.3",
+    "httpx>=0.28.1",
+    "feedparser>=6.0.12",
+    "beautifulsoup4>=4.14.3",
+    "lxml>=5.0",
+    "pydantic>=2.12.5",
+    "pydantic-settings>=2.13.1",
+    "litellm>=1.82.6",
+]
+
+[project.scripts]
+ai-news = "ai_news_reminder.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["ai_news_reminder"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.24",
+    "respx>=0.22",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

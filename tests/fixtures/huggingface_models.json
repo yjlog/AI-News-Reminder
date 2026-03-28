@@ -1,0 +1,28 @@
+[
+  {
+    "_id": "65abc123",
+    "id": "meta-llama/Meta-Llama-3.1-8B",
+    "modelId": "meta-llama/Meta-Llama-3.1-8B",
+    "likes": 2345,
+    "downloads": 567890,
+    "tags": ["pytorch", "safetensors", "llama", "text-generation"],
+    "pipeline_tag": "text-generation",
+    "lastModified": "2026-03-25T10:00:00.000Z",
+    "cardData": {
+      "description": "Meta Llama 3.1 8B base model"
+    }
+  },
+  {
+    "_id": "65abc456",
+    "id": "mistralai/Mistral-7B-v0.3",
+    "modelId": "mistralai/Mistral-7B-v0.3",
+    "likes": 1890,
+    "downloads": 432100,
+    "tags": ["pytorch", "safetensors", "mistral", "text-generation"],
+    "pipeline_tag": "text-generation",
+    "lastModified": "2026-03-24T08:00:00.000Z",
+    "cardData": {
+      "description": "Mistral 7B v0.3 with extended context"
+    }
+  }
+]

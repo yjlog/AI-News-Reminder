@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom">
+  <title>arXiv Query: cs.AI</title>
+  <id>http://arxiv.org/api/cs.AI</id>
+  <updated>2026-03-27T00:00:00Z</updated>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <entry>
+    <id>http://arxiv.org/abs/2603.12345v1</id>
+    <updated>2026-03-25T10:00:00Z</updated>
+    <published>2026-03-25T10:00:00Z</published>
+    <title>Attention Is All You Need For AI Safety: A Comprehensive Survey</title>
+    <summary>We present a comprehensive survey of attention mechanisms applied to AI safety problems. Our analysis covers 200+ papers from 2023-2026.</summary>
+    <author><name>Alice Smith</name></author>
+    <author><name>Bob Johnson</name></author>
+    <arxiv:primary_category term="cs.AI" scheme="http://arxiv.org/schemes/subjects"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemes/subjects"/>
+    <link href="http://arxiv.org/abs/2603.12345v1" rel="alternate" type="text/html"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.67890v1</id>
+    <updated>2026-03-26T14:30:00Z</updated>
+    <published>2026-03-26T14:30:00Z</published>
+    <title>Scaling Laws for In-Context Learning with Large Language Models</title>
+    <summary>We investigate scaling laws governing in-context learning performance as a function of model size, context length, and number of demonstration examples.</summary>
+    <author><name>Carol Wang</name></author>
+    <arxiv:primary_category term="cs.LG" scheme="http://arxiv.org/schemes/subjects"/>
+    <link href="http://arxiv.org/abs/2603.67890v1" rel="alternate" type="text/html"/>
+  </entry>
+</feed>

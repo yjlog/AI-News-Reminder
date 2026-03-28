@@ -1,0 +1,28 @@
+{
+  "total_count": 2,
+  "incomplete_results": false,
+  "items": [
+    {
+      "id": 12345678,
+      "full_name": "openai/whisper-v3",
+      "html_url": "https://github.com/openai/whisper-v3",
+      "description": "Robust speech recognition via large-scale weak supervision",
+      "stargazers_count": 67890,
+      "language": "Python",
+      "topics": ["machine-learning", "deep-learning", "ai", "speech-recognition"],
+      "forks_count": 8901,
+      "pushed_at": "2026-03-25T10:00:00Z"
+    },
+    {
+      "id": 23456789,
+      "full_name": "meta/llama-agent-framework",
+      "html_url": "https://github.com/meta/llama-agent-framework",
+      "description": "A framework for building autonomous agents with LLaMA models",
+      "stargazers_count": 12345,
+      "language": "Python",
+      "topics": ["ai", "agents", "llm"],
+      "forks_count": 2345,
+      "pushed_at": "2026-03-24T08:00:00Z"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+# AI News Reminder Configuration
+# Place as config.toml in project root or specify with --config
+
+days = 5
+
+# Skip items already included in previous digests
+# incremental = true
+
+# Output filename pattern. Supported tokens: {date} (YYYY-MM-DD), {days}
+# output_pattern = "ai_news_{date}.md"
+
+[ai]
+provider = "openai"
+model = "gpt-4o-mini"
+temperature = 0.3
+detail_level = "medium"
+language = "en"
+
+# For local models (Ollama, LM Studio, vLLM):
+# [ai]
+# provider = "ollama"
+# model = "ollama/llama3"
+# base_url = "http://localhost:11434"
+
+[sources.arxiv]
+enabled = true
+categories = ["cs.AI", "cs.CL", "cs.LG", "cs.CV"]
+
+[sources.github]
+enabled = true
+min_stars = 50
+languages = ["python"]
+
+[sources.huggingface]
+enabled = true
+
+[sources.rss]
+enabled = true
+
+# Custom RSS feeds: name = "feed_url"
+# [sources.rss.custom_feeds]
+# "HuggingFace Blog" = "https://huggingface.co/blog/feed.xml"
+# "Meta AI" = "https://ai.meta.com/blog/rss/"
